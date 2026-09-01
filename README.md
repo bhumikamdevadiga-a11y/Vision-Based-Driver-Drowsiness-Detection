@@ -20,7 +20,7 @@ A vision-based driver drowsiness detection system that uses deep learning and co
 Camera Input → Face Detection → Eye Detection → Drowsiness Analysis → Alert
 
 ## Team Members
-- Bhoomika Manjunath Naik – Dataset and preprocessing
-- Bhumika M – Computer vision
+- Bhumika M – Dataset and preprocessing
+- Bhoomika Manjunath Naik– Computer vision
 - Dhruva – Deep learning model
 - G Sajan Kumar – Testing and documentation
